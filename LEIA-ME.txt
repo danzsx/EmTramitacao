@@ -1,0 +1,30 @@
+EM TRAMITAÇÃO
+São Bento do Protocolo • versão alfa para Windows x64
+
+Extraia a pasta e abra Em Tramitacao.exe. Jogue com teclado e mouse ou controle.
+Em Novo expediente, escolha a aparência, a forma de tratamento e o sonho de Alex.
+Siga o losango dourado. A primeira pessoa que você procura é Dona Vera.
+
+Andar                 WASD, setas ou analógico esquerdo
+Correr                Shift ou RB
+Interagir, confirmar  E, Enter ou A
+Mapa e viagem         M ou Y
+Agenda e inventário   J ou X
+Devolver uma memória  Tab ou LB perto de quem a perdeu
+Ação nos encontros    E, clique esquerdo ou A
+Esquiva               Espaço ou B
+Pausa                 Esc ou Start
+Voltar                Esc, botão direito ou B
+
+Ao viajar, selecione o destino pelo nome ou pela imagem. Ao ver um marcador, aproxime-se
+para interagir. Se o Arquivo sumir, tome café na Copa ou beba água no Protocolo.
+É preciso ter 50 de Lucidez para entrar. Acessibilidade e assistência ficam em Preferências.
+
+O jogo salva ao viajar, registrar decisões e concluir etapas. Esc permite um registro manual
+separado. Continuar abre o automático. Carregar registro abre o manual.
+A pasta de dados é %APPDATA%\Godot\app_userdata\Em Tramitação.
+
+O enredo chega aos créditos em quatro atos. Esta edição é uma campanha condensada em
+desenvolvimento. As artes do projeto e as ilustrações geradas com assistência de IA compõem
+os ambientes e personagens. Música e efeitos sintetizados para o jogo. Motor Godot 4.7.2.
+Consulte Godot-LICENSES.txt para os créditos e licenças do motor.
